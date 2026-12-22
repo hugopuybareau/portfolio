@@ -1,5 +1,18 @@
 {
+  "headers": [
+    {
+      "source": "/papa.pdf",
+      "headers": [
+        { "key": "Content-Disposition", "value": "attachment; filename=\"Founding-Sales-A4.pdf\"" },
+        { "key": "X-Robots-Tag", "value": "noindex, noarchive" }
+      ]
+    }
+  ],
   "rewrites": [
+    {
+      "source": "/papa",
+      "destination": "/papa.html"
+    },
     {
       "source": "/(.*)",
       "destination": "/index.html"
